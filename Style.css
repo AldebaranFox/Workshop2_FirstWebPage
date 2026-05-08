@@ -1,0 +1,45 @@
+body{
+   background-color: rgba(0, 0, 0, 0.904);
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+}
+h1{
+   color: rgb(255, 255, 255);
+}
+#InputField{
+   background-color: rgb(150, 253, 219);
+   font-weight: bold;
+   margin: 5px;
+   padding: 5px;
+}
+#SubmitInput{
+   background-color: rgb(164, 164, 164);
+   color: aquamarine;
+   font-weight: bold;
+   margin: 5px;
+   padding: 5px;
+}
+#ItemList{
+   color: rgb(255, 255, 255);
+   font-weight: bold;
+   list-style: none;
+   padding: 0;
+   margin: 0;
+   text-align: center;
+}
+#ItemList li{
+   width: 100%;
+   padding: 6px;
+   margin: 10px auto;
+}
+#ItemList li:nth-child(odd){
+   background-color: rgb(73, 41, 255);
+}
+#ItemList li:nth-child(even){
+   background-color: rgb(213, 60, 255);
+}
+#ItemList li:hover{
+   background-color:rgb(255, 47, 47)
+}

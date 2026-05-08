@@ -1,0 +1,1 @@
+This is a web page that allows you to populate a list via an input field by submitting or pressing "enter". Also you can delete items fromm the list by clicking on them.
