@@ -1,8 +1,10 @@
 
 const itemList = document.querySelector('#ItemList');
+const completedList = document.querySelector('#CompletedList');
 const submitBtn = document.querySelector('#SubmitInput');
 const data = sessionStorage.getItem('data');
 
+var completedItems = [];
 var itemArray = data ? data.split(',-,') : [];
 updateList();
 
@@ -21,10 +23,21 @@ function updateList(){
       itemList.appendChild(li);
 
       li.addEventListener('click', () => {
-         itemArray.splice(i,1);updateList();})
+         itemArray.splice(i,1);updateList();updateCompleted(item)})
       });
 
    saveInfo();
+}
+
+function updateCompleted(item){
+   completedItems.push(item)
+   completedList.innerHTML = "";
+
+   completedItems.forEach((item,i) => {
+      let li = document.createElement('li');
+      li.textContent = item;
+      completedList.appendChild(li);
+   });
 }
 
 function saveInfo(){

@@ -8,6 +8,15 @@ body{
 h1{
    color: rgb(255, 255, 255);
 }
+h2{
+   color: white;
+}
+.Box{
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+}
 #InputField{
    background-color: rgb(150, 253, 219);
    font-weight: bold;
@@ -21,6 +30,12 @@ h1{
    margin: 5px;
    padding: 5px;
 }
+#ListSection{
+   display: flex;
+   gap: 30%;
+   align-items: start;
+   justify-content: center;
+}
 #ItemList{
    color: rgb(255, 255, 255);
    font-weight: bold;
@@ -28,6 +43,7 @@ h1{
    padding: 0;
    margin: 0;
    text-align: center;
+   min-width: 100px;
 }
 #ItemList li{
    width: 100%;
@@ -42,4 +58,24 @@ h1{
 }
 #ItemList li:hover{
    background-color:rgb(255, 47, 47)
+}
+#CompletedList{
+   color: rgb(255, 255, 255);
+   font-weight: bold;
+   list-style: none;
+   padding: 0;
+   margin: 0;
+   text-align: center;
+   min-width: 100px;
+}
+#CompletedList li{
+   width: 100%;
+   padding: 6px;
+   margin: 10px auto;
+}
+#CompletedList li:nth-child(even){
+   background-color: rgb(255, 128, 54);
+}
+#CompletedList li:nth-child(odd){
+   background-color:rgb(166, 176, 25)
 }
